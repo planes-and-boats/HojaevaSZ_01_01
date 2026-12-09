@@ -57,9 +57,9 @@
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\HojaevaSZ_01_03\HojaevaSZ_01_03.csproj">
+    <ProjectReference Include="..\HojaevaSZ_01_03\HojaevaSZ_01_01.csproj">
       <Project>{7c30e71c-f1f6-4e4e-8fc9-d601e4ec25eb}</Project>
-      <Name>HojaevaSZ_01_03</Name>
+      <Name>HojaevaSZ_01_01</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(VSToolsPath)\TeamTest\Microsoft.TestTools.targets" Condition="Exists('$(VSToolsPath)\TeamTest\Microsoft.TestTools.targets')" />
