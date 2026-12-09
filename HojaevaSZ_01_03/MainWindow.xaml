@@ -1,0 +1,46 @@
+﻿<Window x:Class="HojaevaSZ_01_03.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HojaevaSZ_01_03"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel Orientation="Vertical" Margin="20">
+        <TextBlock Text="Качество продукта" FontSize="20" HorizontalAlignment="Center"/>
+        <StackPanel Orientation="Vertical" Margin="20,10">
+            <StackPanel Orientation="Vertical" Margin="10,5">
+                <TextBlock Text="Базовый продукт" FontSize="18" Margin="5"/>
+                <TextBlock Text="Название:"/>
+                <TextBox x:Name="tbNameBaseProduct"/>
+
+                <TextBlock Text="Количество белков (г):"/>
+                <TextBox x:Name="tbProteinBaseProduct"/>
+
+                <TextBlock Text="Количество углеводов (г):"/>
+                <TextBox x:Name="tbUglevodBaseProduct"/>
+
+                <Button x:Name="btnCalcBase" Content="Вычислить качество" Click="btnCalcBase_Click"/>
+                <TextBlock x:Name="tbResult" Margin="5" FontSize="16" FontWeight="Bold"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Vertical" Margin="10,5">
+                <TextBlock Text="Дочесрний продукт" FontSize="18" Margin="5"/>
+                <TextBlock Text="Название:"/>
+                <TextBox x:Name="tbNameSubProduct"/>
+
+                <TextBlock Text="Количество белков (г):"/>
+                <TextBox x:Name="tbProteinSubProduct"/>
+
+                <TextBlock Text="Количество углеводов (г):"/>
+                <TextBox x:Name="tbUglevodSubProduct"/>
+
+                <TextBlock Text="Количество жиров (г):"/>
+                <TextBox x:Name="tbFatSubProduct"/>
+
+                <Button x:Name="btnCalcSub" Content="Вычислить качество" Click="btnCalcSub_Click"/>
+                <TextBlock x:Name="tbSubResult" Margin="5" FontSize="16" FontWeight="Bold"/>
+            </StackPanel>
+        </StackPanel>
+    </StackPanel>
+</Window>
